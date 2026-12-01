@@ -1,0 +1,6 @@
+{
+  "name": "Paramount Academy — Exam Prep",
+  "description": "Full-featured competitive exam study app for Paramount Academy Khandwa with PDF test paper reader, OMR sheet, MCQ test engine, and real performance analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
